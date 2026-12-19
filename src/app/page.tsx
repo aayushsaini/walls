@@ -28,7 +28,7 @@ export default function Home() {
           For experts, not feeds
         </p>
         <h1 className="max-w-3xl text-5xl font-bold leading-[1.05] tracking-tight sm:text-6xl">
-          Medium is a feed you rent. A wall is a place you own.
+          Your wall. Your readers. Your rules.
         </h1>
         <p className="mt-6 max-w-2xl text-lg leading-relaxed text-neutral-600">
           Walls is a publishing home for people with real expertise. Pin your best work,

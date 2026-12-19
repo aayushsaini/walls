@@ -33,7 +33,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="flex-1">{children}</main>
         <footer className="border-t border-neutral-200 py-8">
           <div className="mx-auto w-full max-w-5xl px-6 text-sm text-neutral-500">
-            Walls — Medium is a feed you rent. A wall is a place you own.
+            Walls — your wall, your readers, your rules.
           </div>
         </footer>
       </body>

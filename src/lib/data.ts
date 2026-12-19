@@ -60,12 +60,12 @@ export const walls: Wall[] = [
         tags: ["agents", "identity", "payments"],
       },
       {
-        slug: "medium-is-a-feed-you-rent",
-        title: "Medium is a feed you rent",
+        slug: "own-the-reader-relationship",
+        title: "Own the reader relationship",
         summary:
-          "Writers don't leave Medium over price. They leave over who owns the reader.",
+          "Writers don't leave platforms over price. They leave over who owns the reader.",
         body: [
-          "On Medium you publish into someone else's stream, for someone else's members, paid by a formula you cannot see. Your best work sinks under recency, and your audience is not yours to take with you.",
+          "On a feed you publish into someone else's stream, for someone else's members, paid by a formula you cannot see. Your best work sinks under recency, and your audience is not yours to take with you.",
           "A Wall inverts that: a place you own, best work pinned, gates you set, followers you can export. Humans read it directly. Their agents can find, cite, and buy pieces on their behalf.",
         ],
         gate: "public",

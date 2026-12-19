@@ -1,6 +1,6 @@
 # Walls
 
-**Medium is a feed you rent. A wall is a place you own.**
+**Your wall. Your readers. Your rules.**
 
 Walls is an agent-native publishing home for experts: people with knowledge
 worth paying for but no newsletter habit. Humans read and pay directly;
